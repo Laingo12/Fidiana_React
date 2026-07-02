@@ -1,0 +1,59 @@
+📘 Lesona 1: Ny Telozoro Masin'ny React (.map(), .filter(), ary Arrow Functions)
+Amin'ny React, tsy mampiasa boucle for intsony isika mba hanao lisitra. Mampiasa ny fomba array ao amin'ny JavaScript. Andeha hofehezintsika ireto telo ireto:
+
+1. Ny Arrow Function (=>)
+Izany no soratanao matetika ao anaty React (tsy mampiasa function fahiny loatra isika).
+
+javascript
+// Fomba fahiny (tsy tian'ny React loatra)
+function salama(nama) {
+  return "Salama " + nama;
+}
+
+// Fomba vaovao (Arrow) - Raha tokana ny parameter dia afaka esorina ny ()
+const salama = nama => "Salama " + nama;
+
+// Raha misy zavatra maro atao, ampio ny {} ary tsy maintsy misy return
+const tambajotra = (a, b) => {
+  const valiny = a + b;
+  return valiny * 2;
+};
+2. Ny fomba .map() (Mamadika lisitra)
+Ampiasaina amin'ny React 99% amin'ny fotoana mba hamadihana lisitra ho singa HTML (ohatra: <li>).
+
+Tsingerina amin'ny singa tsirairay ao anaty Array ary mamerina Array vaovao mitovy habe.
+
+javascript
+const anarana = ["Tovo", "Miora", "Faly"];
+
+// Hanova azy ireo ho "Salama Tovo!" sns.
+const valiny = anarana.map(nama => "Salama " + nama + "!");
+console.log(valiny); 
+// Vokatra: ["Salama Tovo!", "Salama Miora!", "Salama Faly!"]
+3. Ny fomba .filter() (Manivana)
+Ampiasaina hanesorana singa tsy tiana ao anaty lisitra (tsy manova ny singa, fa mampihena ny isany).
+
+javascript
+const isa = [10, 25, 5, 40, 15];
+
+// Tadiavo ireo lehibe na mitovy amin'ny 20
+const lehibe = isa.filter(isa => isa >= 20);
+console.log(lehibe); 
+// Vokatra: [25, 40]
+💪 Exercice 1 (Ataovy ary alefao any amiko ny valiny)
+Omeo ity lisitry ny mpianatra ity ianao:
+
+javascript
+const mpianatra = [
+  { anarana: 'Rabe', taona: 17, taranja: 'Math' },
+  { anarana: 'Koto', taona: 20, taranja: 'Science' },
+  { anarana: 'Volana', taona: 16, taranja: 'English' },
+  { anarana: 'Hary', taona: 22, taranja: 'Math' }
+];
+Izao no asaina atao (soraty amin'ny code JavaScript izany):
+
+Ampiasao ny .filter() mba haka ireo mpianatra 18 taona no ho mihoatra (>= 18), ary tehirizo ao amin'ny mpianatraLehibe.
+
+Ampiasao ny .map() amin'io vokatra azonao tamin'ny laharana 1 io mba hamoronana Array vaovao misy fehezanteny toy izao: "Rabe (22 taona) dia mianatra Math".
+
+Ampiasao ny console.log() mba hampisehoana ilay Array vaovao farany.
